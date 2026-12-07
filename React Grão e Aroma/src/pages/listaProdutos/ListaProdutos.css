@@ -1,0 +1,469 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    background-color: #f4eada;
+    overflow-x: hidden;
+    font-family: "Montserrat", sans-serif;
+    color: #3e2a1f;
+}
+
+img,
+svg {
+    max-width: 100%;
+    display: block;
+}
+
+/* -------------- FAIXA VERDE --------------- */
+
+.faixa_verde {
+    background-color: #32452c;
+    padding: 8px 12px;
+    text-align: center;
+}
+
+.faixa_verde span {
+    display: block;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: clamp(10px, 2.8vw, 14px);
+    line-height: 1.5;
+    color: #e6d3b3;
+    letter-spacing: clamp(1px, 0.6vw, 5px);
+}
+
+/* ------------------- CABEÇALHO --------------------- */
+
+.container_produtos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    max-width: 1200px;
+    width: 90%;
+    min-height: 87px;
+    margin: 0 auto;
+    padding: 8px 0;
+}
+
+.container_produtos img {
+    width: 145px;
+    height: auto;
+}
+
+.container_links {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    width: 452px;
+    max-width: 100%;
+    font-size: 17px;
+}
+
+.container_links a {
+    text-decoration: none;
+    color: #3e2a1f;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.container_links a:hover,
+.container_links a:focus-visible {
+    color: #ab8b3d;
+}
+
+.carrinho {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 6px;
+    color: #3e2a1f;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.carrinho svg {
+    width: 100%;
+    height: 100%;
+    fill: currentColor;
+}
+
+/* ---------------------- BANNER ------------------------ */
+
+.produtos_banner {
+    background-color: #e6d3b3;
+}
+
+.banner_container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 0;
+}
+
+.box_texto_produtos {
+    flex: 1 1 50%;
+    min-width: 0;
+}
+
+.foto_container {
+    flex: 1 1 40%;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.produtos_banner img {
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    max-height: 444px;
+    object-fit: contain;
+}
+
+.linha1 {
+    display: block;
+    font-weight: 600;
+    font-size: clamp(12px, 3.4vw, 15px);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    color: #ab8b3d;
+}
+
+.linha2 {
+    display: block;
+    font-size: clamp(34px, 9vw, 60px);
+    line-height: 1.1;
+    color: #3e2a1f;
+    font-family: "Lora", serif;
+    font-weight: 500;
+}
+
+.linha3 {
+    display: block;
+    font-size: clamp(30px, 8vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 12px;
+    color: #32452c;
+    font-family: "Marck Script", cursive;
+    font-weight: 600;
+}
+
+.linha4 {
+    margin-bottom: 10px;
+    line-height: 1.5;
+    font-size: clamp(14px, 3.8vw, 16px);
+    color: #3e2a1f;
+}
+
+.linha4 br {
+    display: none;
+}
+
+/* ---------------------- BUSCA --------------------------- */
+
+.search-container {
+    width: 90%;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    background-color: #f3f3f3;
+    padding: 12px 10px;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.search-form:focus-within {
+    background-color: #fff;
+    border-color: #d1d5db;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.search-icon {
+    width: 20px;
+    height: 20px;
+    color: #9ca3af;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.search-input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%;
+    min-width: 0;
+    font-family: inherit;
+    font-size: 16px; 
+    color: #374151;
+}
+
+.search-input::placeholder {
+    color: #9ca3af;
+}
+
+/* ---------------------- CATÁLOGO --------------------------- */
+
+.corpo_catalogo {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 48px;
+}
+
+.box_texto_principal {
+    padding: 24px 0;
+}
+
+.linha_box_text {
+    display: block;
+    font-weight: 600;
+    font-size: clamp(12px, 3.4vw, 15px);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: #ab8b3d;
+}
+
+.linha_box_text2 {
+    display: block;
+    font-size: clamp(32px, 8vw, 50px);
+    line-height: 1.1;
+    font-weight: 600;
+    font-family: "Lora", serif;
+    color: #3e2a1f;
+}
+
+.cafes, .cafes2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+    gap: 40px 80px;
+    padding: 27px;
+}
+.cafes2{
+
+}
+
+.foto_compra {
+    min-width: 0;
+}
+
+.foto_compra img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.descricao_produto {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.linha_descricao {
+    color: #ab8b3d;
+    font-size: 13px;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.linha_descricao2 {
+    color: #3e2a1f;
+    font-size: clamp(30px, 8vw, 43px);
+    line-height: 1.15;
+    font-family: "Lora", serif;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.linha_descricao3 {
+    font-size: clamp(16px, 4.4vw, 20px);
+    line-height: 1.3;
+    color: #3e2a1f;
+}
+
+.descricao_produto hr {
+    border: none;
+    background-color: #ab8b3d;
+    width: 100%;
+    height: 3px;
+    margin-top: 16px;
+}
+
+/* ----------------------- FOOTER -------------------------- */
+
+footer .base_footer {
+    display: flex;
+    justify-content: center;
+    background-color: #e6d3b3;
+    width: 100%;
+}
+
+.footer_container {
+    width: 90%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    padding: 20px 0;
+}
+
+.footer_container img {
+    width: 150px;
+    height: auto;
+}
+
+.footer_container span {
+    font-size: 18px;
+    color: #32452c;
+}
+
+.footer_links {
+    display: flex;
+    gap: 24px;
+    font-size: 18px;
+}
+
+.footer_links a {
+    text-decoration: none;
+    color: #32452c;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.footer_links a:hover,
+.footer_links a:focus-visible {
+    text-decoration: underline;
+}
+
+/* ---------------------- RESPONSIVO -------------------------- */
+
+
+@media screen and (max-width: 900px) {
+    .container_links {
+        width: auto;
+        gap: 20px;
+        display: none;
+    }
+
+    .banner_container {
+        gap: 20px;
+    }
+}
+
+
+@media screen and (max-width: 800px) {
+    .carrinho {
+        display: block;
+    }
+
+    .container_produtos {
+        min-height: 0;
+    }
+    
+
+    
+    .container_links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 20px;
+        font-size: 13px;
+    }
+
+    .banner_container {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 28px 0;
+    }
+
+    .box_texto_produtos,
+    .foto_container {
+        flex: none;
+        width: 100%;
+    }
+
+    .produtos_banner img {
+        max-width: 320px;
+        max-height: 360px;
+    }
+
+    .box_texto_principal {
+        text-align: center;
+    }
+
+    .footer_container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer_container span {
+       
+        display: none;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .container_produtos,
+    .banner_container,
+    .corpo_catalogo,
+    .footer_container {
+        width: 92%;
+    }
+    .footer_container{}
+
+    .container_produtos img {
+        width: 100px;
+    }
+
+    .cafes {
+        gap: 36px;
+    }
+
+    .linha_descricao {
+        font-size: 12px;
+    }
+
+    .footer_links {
+        font-size: 16px;
+        gap: 20px;
+      
+    }
+}
+
+@media screen and (max-width: 340px) {
+    .container_links {
+        gap: 6px 14px;
+        font-size: 12px;
+    }
+
+    .faixa_verde span {
+        letter-spacing: 1px;
+    }
+}
+
+
+
+
