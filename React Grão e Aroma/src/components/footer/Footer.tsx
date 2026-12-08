@@ -1,5 +1,4 @@
 import './Footer.css';
-import { Link } from 'react-router-dom';
 import logo from '../../assets/img/logo 2.png';
 
 
@@ -14,9 +13,6 @@ function Footer() {
       />
       <span>©café de verdade, para sentir</span>
      <nav className="footer_links">
-  <Link to="/">início</Link>
-  <Link to="/nossa-historia">nossa história</Link>
-  <Link to="/avaliacao">avaliação</Link>
   <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
     instagram
   </a>

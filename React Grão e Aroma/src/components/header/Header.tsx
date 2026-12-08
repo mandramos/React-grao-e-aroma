@@ -1,9 +1,12 @@
 import './Header.css';
 import logo from '../../assets/img/logo 2.png';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+
 
 
 function Header() {
+      const { pathname } = useLocation();
+
 
     return (
         <header className="container_produtos">
@@ -12,9 +15,12 @@ function Header() {
                 alt="Grão & Aroma"
             />
             <nav className="container_links">
-                <Link to="/">início</Link>
-                <Link to="/nossa-historia">nossa história</Link>
-                <Link to="/avaliacao">avaliação</Link>
+                <Link to=""></Link>
+                { pathname === "/" ?
+                    <Link to="/produtos">Nossos cafés</Link> :
+                    <Link to="/">Home</Link>
+                }
+                <Link to="/detalheProduto/:id">Avaliação</Link>
             </nav>
             <button className="carrinho" type="button" aria-label="Carrinho">
                 <svg

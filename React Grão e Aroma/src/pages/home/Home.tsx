@@ -1,4 +1,19 @@
-<main>
+
+import './Home.css'
+import imgBanner from '../../assets/img/banner.png';
+import { Link } from 'react-router-dom';
+import categoria1 from '../../assets/img/achocolatadoedoce.jpg'
+import categoria2 from '../../assets/img/amendoadosecremoso.jpg'
+import categoria3 from '../../assets/img/frutadoerefrescante.jpg'
+import historia from '../../assets/img/historia.jpg'
+
+
+function Home() {
+
+  return (
+    <>
+  
+  <main>
   <h1>Pagina inicial grao e Aroma</h1>
   <section className="home_banner">
     <div className="home_container banner_container">
@@ -13,56 +28,30 @@
           Cada grão selecionado revela uma experiência sensorial única. <br />{" "}
           Descubra o café que dialoga com o seu paladar.
         </p>
-        <a>Escolha seu café</a>
+        <Link to= "./produtos">Escolha seu café</Link>
       </div>
-      <img src="../img/banner.png" alt="" />
+      <img src={imgBanner} alt="" />
     </div>
   </section>
   <section className="container_cafes">
     <div className="home_subtitulo">
-      <h2>recomendações</h2>
+      <h2>Categorias</h2>
       <hr />
       <div className="cafes">
+        <Link to= "">
         <div className="vermelha_e_silvestre">
-          <img src="../img/rubi.png" alt="" />
-          <div className="texto_cafe">
-            <h3>Vermelha e Silvestre</h3>
-            <p>
-              Grãos de torra média com hibisco <br />e notas de jasmim. <br />{" "}
-              Floral, vibrante e irresistivelmente silvestre.
-            </p>
-          </div>
-        </div>
+          <img src={categoria1} alt="" />
+        </div></Link>
+        <Link to="">
         <div className="cacau_e_fineza">
-          <img src="../img/cacau.png" alt="" />
-          <div className="texto_cafe">
-            <h3>Cacau e Fineza</h3>
-            <p>
-              Grãos de torra média com sensorial intenso <br /> de cacau. <br />{" "}
-              Doçura aveludada e sofisticação em cada xícara.
-            </p>
-          </div>
+          <img src={categoria2}alt="" />
         </div>
+        </Link>
+        <Link to="">
         <div className="sitrico_e_brilho">
-          <img src="../img/limao.png" alt="" />
-          <div className="texto_cafe">
-            <h3>Sitríco e Brilho</h3>
-            <p>
-              Torra média com limão siciliano e toque de menta. <br />
-              Frescor cítrico e leveza que brilha no paladar.
-            </p>
-          </div>
+          <img src={categoria3} alt="" />
         </div>
-        <div className="caramelo_dourado">
-          <img src="../img/caramelo.png" alt="Caramelo Dourado" />
-          <div className="texto_cafe">
-            <h3>Caramelo Dourado</h3>
-            <p>
-              Grãos de torra média com sensorial de caramelo salgado. <br />
-              Doçura aveludada e finalização suave.
-            </p>
-          </div>
-        </div>
+        </Link>
       </div>
     </div>
   </section>
@@ -81,8 +70,19 @@
         </p>
       </div>
       <div className="historia_img">
-        <img src="imagens/cafe.jpg" alt="Café artesanal da Grão e Aroma" />
+        <img
+          src={historia}
+          alt="Café artesanal da Grão e Aroma"
+        />
       </div>
     </div>
   </section>
 </main>
+
+  
+ 
+</>
+  )
+}
+
+export default Home;
