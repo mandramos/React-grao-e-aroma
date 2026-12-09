@@ -1,7 +1,6 @@
 import './AdmProdutos.css'
 
-export default function AdmProdutos() {
-
+function AdmProdutos() {
   return (
 
 
@@ -152,5 +151,8 @@ export default function AdmProdutos() {
         </div>
       </section>
     </main>
+ 
   )
 }
+
+export default AdmProdutos;

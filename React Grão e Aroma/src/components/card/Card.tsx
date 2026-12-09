@@ -1,31 +1,51 @@
+import { Link } from 'react-router-dom';
 import './Card.css';
 
- type CardProps = {
- imagem: string;
- nome: string;
- descricao: string;
- precoPorKg: number;
- };
+interface CardProps {
+  id: number | string;
+  imgProduto: string;
+  nome: string;
+  descricao: string;
+  valor: number;
+  quantidadeAvaliacoes: number;
+  nota: number;
+}
 
- export default function Card({
- imagem,
- nome,
- descricao,
- precoPorKg,
- }: CardProps) {
- const preco = precoPorKg.toLocaleString('pt-BR', {
- style: 'currency',
- currency: 'BRL',
- });
+function Card({
+  id,
+  imgProduto,
+  nome,
+  descricao,
+  valor,
+  quantidadeAvaliacoes,
+  nota,
+}: CardProps) {
+  return (
+    <div className="prod_card">
+      <figure>
+        <img src={imgProduto} alt={nome} />
+      </figure>
 
- return (
-<article className="prod_card">
- <img className="prod_card_imagem" src={imagem} alt={nome} />
- <div className="prod_card_conteudo">
- <h2>{nome}</h2>
- <p className="prod_card_descricao">{descricao}</p>
- <p className="prod_card_preco">{preco} / kg</p>
- </div>
- </article>
- );
- }
+      <h2>
+        <Link to={`/detProdutos/${id}`}>{nome}</Link>
+      </h2>
+
+      <p className="card_desc">{descricao}</p>
+
+      <div className="card_rodape">
+        <span>
+          {valor.toLocaleString('pt-BR', {
+            style: 'currency',
+            currency: 'BRL',
+          })}
+        </span>
+        <div className="card_av">
+          <span>★ {nota}</span>
+          <span>({quantidadeAvaliacoes})</span>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default Card;

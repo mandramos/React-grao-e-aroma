@@ -251,14 +251,11 @@ svg {
 }
 
 .cafes, .cafes2 {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+
     gap: 40px 80px;
     padding: 27px;
 }
-.cafes2{
 
-}
 
 .foto_compra {
     min-width: 0;
@@ -310,52 +307,7 @@ svg {
 
 /* ----------------------- FOOTER -------------------------- */
 
-footer .base_footer {
-    display: flex;
-    justify-content: center;
-    background-color: #e6d3b3;
-    width: 100%;
-}
 
-.footer_container {
-    width: 90%;
-    max-width: 1200px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px 24px;
-    padding: 20px 0;
-}
-
-.footer_container img {
-    width: 150px;
-    height: auto;
-}
-
-.footer_container span {
-    font-size: 18px;
-    color: #32452c;
-}
-
-.footer_links {
-    display: flex;
-    gap: 24px;
-    font-size: 18px;
-}
-
-.footer_links a {
-    text-decoration: none;
-    color: #32452c;
-    text-transform: uppercase;
-    font-weight: 600;
-    font-size: 15px;
-}
-
-.footer_links a:hover,
-.footer_links a:focus-visible {
-    text-decoration: underline;
-}
 
 /* ---------------------- RESPONSIVO -------------------------- */
 
@@ -414,25 +366,17 @@ footer .base_footer {
         text-align: center;
     }
 
-    .footer_container {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .footer_container span {
-       
-        display: none;
-    }
+    
 }
 
 @media screen and (max-width: 400px) {
     .container_produtos,
     .banner_container,
-    .corpo_catalogo,
-    .footer_container {
+    .corpo_catalogo
+     {
         width: 92%;
     }
-    .footer_container{}
+    
 
     .container_produtos img {
         width: 100px;
@@ -446,11 +390,7 @@ footer .base_footer {
         font-size: 12px;
     }
 
-    .footer_links {
-        font-size: 16px;
-        gap: 20px;
-      
-    }
+    
 }
 
 @media screen and (max-width: 340px) {

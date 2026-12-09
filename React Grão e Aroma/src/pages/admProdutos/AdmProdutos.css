@@ -397,50 +397,7 @@ label[for="nome"] {
 
 
     /* --------footer------ */
-    footer {
-        background-color:var(--corPrincipal);
-        /* height: 110px; */
-        display: flex;
-        align-items: center;
-
-    }
-
-    footer img {
-        width: 150px;
-    }
-
-    .footer_container {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-
-    }
-
-    .nav_footer {
-        display: flex;
-        justify-content: space-between;
-        width: 160px;
-    }
-
-    .nav_footer a {
-        display: flex;
-
-    }
-
-    .footer_container span,
-    .nav_footera a {
-        font-family: "Hanken Grotesk", sans-serif;
-        text-decoration: none;
-        color: #3e2a1f;
-    }
-
-    .nav_footer a {
-        text-decoration: none;
-        color: #3e2a1f;
-    }
-
-
-
+    
     
 /* --------- MEDIAS-------*/
 
@@ -532,48 +489,7 @@ label[for="nome"] {
 
 
 
-.footer{
-    background-color: var(--corPrincipal);
-}
 
-
-
-
-
-    .footer_container {
-        display: flex;
-        justify-content: space-between;
-        flex-direction: column;
-        align-items: center;
-        width: 500px;
-        max-width: 80%;
-        flex-direction: column-reverse;
-        
-
-    }
-
-
-
-
-    .footer_container .nav_footer{
-        order: 3;
-    }
-
-
-
-.footer_container span{
-    font-size: 12px;
-    padding-bottom: 10px;
-    order: 1;
-}
-
-
-.footer_container img{
-    width: 100px;
-    padding-bottom: 10px;
-    padding-top: 16px;
-    order: 2;
-}
 
 
 

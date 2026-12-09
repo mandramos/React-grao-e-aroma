@@ -1,5 +1,5 @@
 * {
-    width: 100%;
+  
     margin: 0;
     padding: 0;
     box-sizing: border-box
@@ -146,8 +146,6 @@ h1 {
     margin: 0 auto;
     margin-bottom: 100px;
     display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
     justify-content: center;
     gap: 30px;
     border-radius: 12px;
@@ -200,43 +198,6 @@ h1 {
     flex-direction: column;
     justify-content: center;
 
-}
-
-footer {
-    background-color: #f4eada;
-    border: 2px solid #7a5230;
-    height: 80px;
-    display: flex;
-    align-items: center;
-}
-
-.footer_container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    max-width: 1200px;
-    width: 90%;
-    margin: 0 auto;
-    gap: 200px;
-}
-
-
-.img_footer {
-    height: auto;
-    width: 100px;
-}
-
-.nav_footer {
-    display: flex;
-    justify-content: space-between;
-    gap: 80px;
-}
-
-.nav_footer a {
-    text-decoration: none;
-    color: #3e2a1f;
-    font-family: 'Inter', system-ui, sans-serif;
-    font-size: 16px;
 }
 
 .img_2 {
@@ -294,165 +255,3 @@ footer {
 
 
 
-@media screen and (max-width:768px) {
-    .icone_menu {
-        display: block;
-        width: 50px;
-        color: #3e2a1f;
-    }
-
-    .nav_cabecalho {
-        display: none;
-    }
-
-
-    .banner_container img {
-        width: 250px;
-
-    }
-
-
-    .cafes {
-        display: flex;
-        flex-direction: column;
-        font-size: 10px;
-        gap: 28px;
-    }
-
-
-
-    .box_texto span {
-        display: flex;
-        font-size: 40px;
-        justify-content: center;
-
-    }
-
-    .container_cafes {
-        padding: 40px 16px;
-        width: 100%;
-    }
-
-    .box_texto {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .banner_container {
-        gap: 100px;
-        display: flex;
-        flex-direction: column;
-        width: 100%;
-    }
-
-
-
-
-
-    .vermelha_e_silvestre img,
-    .cacau_e_fineza img,
-    .sitrico_e_brilho img,
-    .caramelo_dourado img {
-        width: 200px;
-    }
-
-    .img_mobile {
-        display: block;
-    }
-
-
-
-    .banner_container>img {
-        display: none;
-    }
-
-
-
-
-    .home_subtitulo {
-        text-align: center;
-        margin-left: 0;
-        margin-right: 0;
-        padding-left: 0;
-        padding-right: 0;
-        font-size: 20px;
-    }
-
-
-
-
-    .vermelha_e_silvestre,
-    .sitrico_e_brilho {
-        gap: 10px;
-    }
-
-    .cafes {
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-        gap: 30px;
-    }
-
-
-    .historia_img {
-        width: 50%;
-        max-width: 1200px;
-    }
-
-
-    .vermelha_e_silvestre img,
-    .cacau_e_fineza img,
-    .sitrico_e_brilho img,
-    .caramelo_dourado img {
-        width: 100%;
-        max-width: 1200px;
-        height: auto;
-        flex-shrink: 0;
-    }
-
-    .texto_cafe {
-        flex: 1;
-        min-width: 0;
-    }
-
-    .texto_cafe h3 {
-        font-size: 18px;
-        margin-bottom: 10px;
-        overflow-wrap: break-word;
-    }
-
-    .historia_conteudo p {
-        color: #68574b;
-        font-size: 10px;
-        line-height: 1.4;
-        margin-bottom: 16px;
-    }
-
-    .historia_conteudo h2 {
-        color: #402b20;
-        font-size: 20px;
-        line-height: 1.0;
-        margin: 18px 0;
-    }
-
-    .nossa_historia {
-        background-color: #f5eee5;
-        padding: 60px 10%;
-    }
-
-    .texto_cafe p {
-        font-size: 12px;
-        overflow-wrap: break-word;
-    }
-
-    .footer_container {
-        flex-direction: column;
-        align-items: center;
-        gap: 15px;
-    }
-
-    .img_footer {
-        width: 60px;
-    }
-}
