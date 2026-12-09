@@ -1,0 +1,70 @@
+.dialog_overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(62, 42, 31, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.dialog_box {
+  background-color: #f4eada;
+  border: 2px solid #7a5230;
+  border-radius: 12px;
+  padding: 28px;
+  max-width: 420px;
+  width: 100%;
+  color: #3e2a1f;
+  font-family: 'Inter', system-ui, sans-serif;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.dialog_box h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 22px;
+  color: #3e2a1f;
+  margin-bottom: 12px;
+}
+
+.dialog_box p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #68574b;
+  margin-bottom: 24px;
+}
+
+.dialog_acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.dialog_btn_cancelar,
+.dialog_btn_confirmar {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.dialog_btn_cancelar {
+  background-color: transparent;
+  border: 1px solid #7a5230;
+  color: #3e2a1f;
+}
+
+.dialog_btn_confirmar {
+  background-color: #32452c;
+  border: none;
+  color: #e6d3b3;
+}
+
+.dialog_btn_cancelar:hover,
+.dialog_btn_confirmar:hover {
+  opacity: 0.85;
+}
