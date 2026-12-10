@@ -15,7 +15,6 @@
 }
 
 body {
-    cursor: url(./assets/img/mug-marshmallows.svg), auto;
      background-color: #f4eada;
     overflow-x: hidden;
     font-family: var(--fontMontserrat);

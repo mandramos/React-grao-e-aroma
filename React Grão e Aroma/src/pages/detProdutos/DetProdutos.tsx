@@ -11,11 +11,12 @@ export default function DetProdutos() {
   const [erro, setErro] = useState('');
 
   useEffect(() => {
-    if (!id) return;
+    const produtoId = Number(id || 1);
 
     setCarregando(true);
+    setErro('');
     produtoService
-      .buscar(Number(id))
+      .buscar(produtoId)
       .then((dados) => setProduto(dados))
       .catch(() => setErro('Não foi possível carregar os detalhes do produto.'))
       .finally(() => setCarregando(false));
@@ -23,65 +24,84 @@ export default function DetProdutos() {
 
   if (carregando) {
     return (
-      <main>
-        <section>
-          <p>Carregando produto...</p>
-        </section>
+      <main className="detalhe_pagina">
+        <p className="detalhe_status">Carregando produto...</p>
       </main>
     );
   }
 
   if (erro || !produto) {
     return (
-      <main>
-        <section>
-          <p>{erro || 'Produto não encontrado.'}</p>
-        </section>
+      <main className="detalhe_pagina">
+        <p className="detalhe_status">{erro || 'Produto não encontrado.'}</p>
       </main>
     );
   }
 
+  // Número do WhatsApp (55 + DDD + Número, sem espaços ou traços)
+  const telefoneWhatsApp = '5511999999999';
+
+  const precoFormatado = produto.precoPorKg.toLocaleString('pt-BR', {
+    style: 'currency',
+    currency: 'BRL',
+  });
+
+  const mensagem = `Olá! Gostaria de comprar o café *${produto.nome}* (${precoFormatado} / kg) do site Grão & Aroma.`;
+  const linkWhatsApp = `https://wa.me/${telefoneWhatsApp}?text=${encodeURIComponent(mensagem)}`;
+
   return (
-    <main>
-      <section>
-        <div className="produto">
-          <div className="produto_img">
-            {produto.imagem ? (
-              <img
-                src={`http://localhost:3000/${produto.imagem}`}
-                alt={produto.nome}
-              />
-            ) : (
-              <div className="produto_saco">
-                GRÃO
-                <br />
-                &amp; AROMA
-              </div>
-            )}
-            <p className="produto_descricao">{produto.descricaoLonga}</p>
+    <main className="detalhe_pagina">
+      <section className="produto">
+        <div className="produto_img">
+          {produto.imagem ? (
+            <img
+              src={`http://localhost:3000/${produto.imagem}`}
+              alt={produto.nome}
+            />
+          ) : (
+            <div className="produto_saco">
+              GRÃO
+              <br />
+              &amp; AROMA
+            </div>
+          )}
+        </div>
+
+        <div className="produto_info">
+          <span className="produto_subtitulo">{produto.descricaoCurta}</span>
+          <h1 className="produto_nome">{produto.nome}</h1>
+
+          <p className="produto_descricao">{produto.descricaoLonga}</p>
+
+          <div className="avaliacao">
+            <div className="avaliacao_topo">
+              <span className="estrelas">★★★★★</span>
+              <span className="avaliacao_nota">4.9 (128 avaliações)</span>
+            </div>
+            <p className="avaliacao_texto">
+              “O melhor café que já tomei em casa. Doce, encorpado e muito equilibrado.”
+            </p>
+            <p className="avaliacao_autor">
+              — Marina, SP · +120 pessoas compraram este mês
+            </p>
           </div>
 
-          <div className="produto_info">
-            <h1 className="produto_nome">{produto.nome}</h1>
-
-            <div className="avaliacao">
-              <div className="estrelas">★★★★★</div>
-              <p className="avaliacao_texto">{produto.descricaoCurta}</p>
-              <p className="avaliacao">
-                — Marina, SP · +120 pessoas compraram este mês
-              </p>
-            </div>
-
-            <div className="produto_rodape">
+          <div className="produto_rodape">
+            <div className="produto_preco_box">
+              <span className="produto_preco_label">Valor por quilo</span>
               <span className="produto_preco">
-                {produto.precoPorKg.toLocaleString('pt-BR', {
-                  style: 'currency',
-                  currency: 'BRL',
-                })}{' '}
-                / kg
+                {precoFormatado} <small>/ kg</small>
               </span>
-              <button className="botao">Comprar</button>
             </div>
+
+            <a
+              href={linkWhatsApp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="botao"
+            >
+              Comprar
+            </a>
           </div>
         </div>
       </section>
