@@ -27,7 +27,7 @@ function Card({
       </figure>
 
       <h2>
-        <Link to={`/detProdutos/${id}`}>{nome}</Link>
+        <Link to={`/detalheProduto/${id}`}>{nome}</Link>
       </h2>
 
       <p className="card_desc">{descricao}</p>

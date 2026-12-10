@@ -4,34 +4,42 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 12px 24px;
+    flex-wrap: nowrap; /* Impede os links de caírem para a linha de baixo */
+    gap: 24px;
     max-width: 1200px;
     width: 90%;
-    min-height: 87px;
+    height: 87px;
     margin: 0 auto;
     padding: 8px 0;
 }
 
+.container_produtos > a {
+    width: auto; /* Sobrescreve qualquer width global vindo de * */
+    display: flex;
+    align-items: center;
+}
+
 .container_produtos img {
-    width: 145px;
+    width: 110px;
     height: auto;
 }
 
 .container_links {
     display: flex;
-    justify-content: space-between;
-    gap: 24px;
-    width: 452px;
-    max-width: 100%;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 40px;
+    width: auto; /* Evita esticar o bloco dos links */
     font-size: 17px;
 }
 
 .container_links a {
+    width: auto;
     text-decoration: none;
     color: #3e2a1f;
     font-weight: 600;
     text-transform: uppercase;
+    white-space: nowrap;
 }
 
 .container_links a:hover,

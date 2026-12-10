@@ -1,331 +1,138 @@
-
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-body {
-    background-color: #F4EADA;
-    font-family: 'Inter', system-ui, sans-serif;
-    color: #3e2a1f;
+.login-page {
+  background-color: #F4EADA;
+  color: #3e2a1f;
+  width: 100%;
 }
 
-/* --- CABEÇALHO --- */
-  .header_container{
-    background-color: #e6d3b3
-
- }
-
-.grupo_header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    max-width: 1200px;
-    width: 90%;
-    margin: 0 auto;
-    padding: 8px 0;
-    background-color: #e6d3b3;
+.login-container {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  width: 100%;
+  min-height: calc(100vh - 90px);
 }
 
-.grupo_header img {
-    width: 145px;
-    height: auto;
+/* Metade esquerda: imagem contida sem estourar */
+.login-imagem {
+  flex: 0 0 50%;
+  max-width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
 }
 
-.container_links {
-    display: flex;
-    justify-content: space-between;
-    width: 452px;
-    max-width: 100%;
-    font-size: 17px;
+.login-imagem img {
+  width: 100%;
+  height: 750px;
+  max-height: calc(100vh - 90px);
+  object-fit: cover;
 }
 
-.container_links a {
-    text-decoration: none;
-    color: #3e2a1f;
-    font-weight: 600;
-    text-transform: uppercase;
+/* Metade direita: formulário centralizado */
+.login-formulario {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
 }
 
-.container_links a:hover,
-.container_links a:focus-visible {
-    color: #ab8b3d;
+.login-conteudo {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
-.carrinho {
-    display: none;
-    width: 42px;
-    height: 42px;
-    padding: 6px;
-    color: #3e2a1f;
-    background-color: transparent;
-    border: none;
-    cursor: pointer;
+.login-conteudo .input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
 }
 
-.carrinho svg {
-    width: 100%;
-    height: 100%;
-    fill: currentColor;
+.login-conteudo .input-group label {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #3e2a1f;
 }
 
-/* --- FOTO --- */
-.container {
-    display: flex;
-    flex-direction: row;
-    align-items: stretch;
-    min-height: 100vh;
+.login-conteudo .input-group input {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  font-size: 15px;
+  border: 1px solid #7a5533;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #3e2a1f;
 }
 
-/* Imagem ocupa metade da tela e não encolhe */
-.container img {
-    flex: 0 0 50%;
-   
-    object-fit: cover;
+/* Campo de senha + botão do olho */
+.campo-senha {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
 }
 
-/* Formulário ocupa a outra metade, centralizado */
-.formulario {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    
-    gap: 20px;
-  
-    padding-left: 176px
+.campo-senha input {
+  padding-right: 42px;
 }
 
-/* Todos os blocos com a mesma largura */
-.formulario .input-group,
-.formulario .container_login {
-   padding-right: 197px;
-
-    padding: 0;
+.btn-olho {
+  position: absolute;
+  right: 10px;
+  background: transparent;
+  border: none;
+  color: #7a5533;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
 }
 
-.input-group label {
-    display: block;
-    margin-bottom: 6px;
-}
-
-.input-group input {
-    width: 100%;
-    height: 40px;
-    padding: 0 12px;
-    border: 1px solid #7a5533;
-    border-radius: 4px;
-}
-
-/* Campo de senha: input + olho dentro */
-.linha3 {
-    position: relative;
-    display: block;      /* anula qualquer flex antigo */
-    width: 100%;
-}
-
-.linha3 input {
-    padding-right: 44px; /* espaço para o ícone */
-    width: 502px;
-    padding: 0 10px;
-    border-radius: 4px 0 0 4px;
-}
-
-.linha3 button {
-    position: absolute;
-    right: 8px;
-    top: 50%;
-    transform: translateY(-50%);
-    width: auto;
-    height: auto;
-    padding: 4px;
-    background: none;
-    border: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
+.login-erro {
+  color: #b91c1c;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 /* Botão principal */
-.button1 {
-    width: 100%;
-    height: 44px;
-    background-color: #7a5533;
-    color: #fff;
-    border: none;
-    border-radius: 4px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
+.login-conteudo .button1 {
+  width: 100%;
+  height: 44px;
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #7a5230;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
 }
 
-
-
-/* --- CAMPOS DE LOGIN --- */
-.login {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    width: 100%;
-    max-width: 550px;
+.login-conteudo .button1:hover:not(:disabled) {
+  background-color: #5c3d23;
 }
 
-.input-group {
-    font-size: 19px;
-    font-weight: 600;
-    color: #3e2a1f;
-    margin-bottom: 25px;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
+.login-conteudo .button1:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
 }
 
-.linha1 input {
-    
-    height: 38px;
-    padding: 0 10px;
-    border: 1px solid #7a5230;
-    border-radius: 4px;
-    padding-right: 197px;
+/* Responsivo */
+@media screen and (max-width: 900px) {
+  .login-imagem {
+    display: none;
+  }
 
-}
-
-/* Campo de senha + botão do olho alinhados perfeitamente */
-.linha3 {
-    display: flex;
-    width: 100%;
-}
-
-.linha3 input {
-    flex: 1; /* Ocupa todo o espaço restante ao lado do botão */
-    height: 36px;
-    padding: 0 10px;
-    
-    border-radius:3px
-}
-
-.linha3 button {
-    width: 42px;
-    height: 36px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: #fff;
-    border: 1px solid #7a5230;
-    border-left: none;
-  
-    cursor: pointer;
-    border-right: none;
-}
-
-/* --- BOTÃO DE ENVIO --- */
-.linha2 {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-}
-
-.button1 {
-    width: 100%;
-    height: 42px;
-    font-size: 18px;
-    font-weight: bold;
-    background-color: #7a5230;
-    color: #fff;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    margin-bottom: 20px;
-}
-
-.button1:hover {
-    background-color: #5c3d23;
-}
-
-/* --- RODAPÉ (MANTIDO CASO USE EM OUTRA PARTE) --- */
-
-
-
-.carrinho{
-    width: 20px;
-}
-
-
-/* MIDIA */
-
-@media screen and (max-width: 1200px) {
-    .container_links {
-        width: auto;
-        gap: 20px;
-        display: none;
-    }
-
-    .banner_container {
-        gap: 20px;
-    }
-    .container img{
-        display:none
-    }
-    .formulario{
-        padding-left: 0;
-        padding: 48px;
-
-    }
-    .input-group input{
-        width: 100%;
-
-    }
-    .linha3{
-        width: 100%;
-    }
-    .button1{
-        width: 85%;
-    }
-}
-
-
-@media screen and (max-width: 800px) {
-    .carrinho {
-        display: block;
-        width: 38px;
-    }
-
-
-.container_links {
-        order: 3;
-        width: 100%;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 8px 20px;
-        font-size: 13px;
-    }
-
-
-}
-
-
-
-@media screen and (max-width: 400px) {
-
-
-.container_produtos
-
-{
-
-
-  width: 92%;
-    }
-
-
-.container_produtos img {
-        width: 100px;
-    }
-
-}
-@media screen and (max-width: 340px) {
-    .container_links {
-        gap: 6px 14px;
-        font-size: 12px;
-    }
+  .login-formulario {
+    padding: 48px 20px;
+  }
 }

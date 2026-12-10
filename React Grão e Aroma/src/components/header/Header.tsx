@@ -5,18 +5,21 @@ import { Link, useLocation } from 'react-router-dom';
 
 
 function Header() {
-      const { pathname } = useLocation();
+    const { pathname } = useLocation();
 
 
     return (
         <header className="container_produtos">
-            <img
-                src={logo}
-                alt="Grão & Aroma"
-            />
+            <Link to="/login">
+                <img
+                    src={logo}
+                    alt="Grão & Aroma"
+
+                />
+            </Link>
             <nav className="container_links">
-                <Link to=""></Link>
-                { pathname === "/" ?
+                
+                {pathname === "/" ?
                     <Link to="/produtos">Nossos cafés</Link> :
                     <Link to="/">Home</Link>
                 }

@@ -23,14 +23,16 @@ function Home() {
           <br />
           uma nova sensação
         </span>
-        <img className="img_mobile" src="../img/banner.png" alt="" />
+        <img className="img_mobile" src={imgBanner} alt="" />
         <p>
           Cada grão selecionado revela uma experiência sensorial única. <br />{" "}
           Descubra o café que dialoga com o seu paladar.
         </p>
         <Link to= "./produtos">Escolha seu café</Link>
       </div>
+      <Link to= "./produtos">
       <img src={imgBanner} alt="" />
+      </Link>
     </div>
   </section>
   <section className="container_cafes">
