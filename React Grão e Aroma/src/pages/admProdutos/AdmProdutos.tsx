@@ -143,7 +143,7 @@ function AdmProdutos() {
       <h1>Página administrativa - Grão &amp; Aroma</h1>
       <section className="Cad_produtos">
         <div className="container cad_container">
-          <img className="logo_café" src={logoCafe} alt="Logo Grão & Aroma" />
+          {/* <img className="logo_café" src={logoCafe} alt="Logo Grão & Aroma" /> */}
           <div className="box_h2">
             <h2>Cadastro de Produtos</h2>
             <span>Catálogo de produtos</span>
@@ -271,10 +271,10 @@ function AdmProdutos() {
             </div>
             {erro && <p role="alert">{erro}</p>}
             {mensagem && <p role="status">{mensagem}</p>}
-            <button type="submit" disabled={salvando}>
-              {salvando ? 'Salvando...' : 'Cadastrar'}
-            </button>
           </form>
+           <button type="submit" className="btn-cadastrar">
+    Cadastrar
+</button>
         </div>
       </section>
       <section className="list_produtos">
