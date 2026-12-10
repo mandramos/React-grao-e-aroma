@@ -1,4 +1,12 @@
 /* ------------------- CABEÇALHO --------------------- */
+.header_principal {
+    width: 100%;
+    background-color: #e6d3b3;
+    border-bottom: 1px solid #fcd8a8;
+    box-shadow: 0 2px 6px rgba(62, 42, 31, 0.08);
+}
+
+
 
 .container_produtos {
     display: flex;
@@ -19,11 +27,13 @@
     align-items: center;
 }
 
-.container_produtos img {
-    width: 110px;
-    height: auto;
-}
 
+
+.container_produtos img {
+    width: 129px;
+    height: auto;
+    border: none;
+}
 .container_links {
     display: flex;
     justify-content: flex-end;

@@ -38,7 +38,7 @@ function Home() {
   <section className="container_cafes">
     <div className="home_subtitulo">
       <h2>Categorias</h2>
-      <hr />
+      
       <div className="cafes">
         <Link to= "/produtos?categoria=1">
         <div className="vermelha_e_silvestre">
