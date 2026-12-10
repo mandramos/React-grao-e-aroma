@@ -2,7 +2,7 @@ import './Login.css';
 import lateral from '../../assets/img/café login.png'
 import { useNavigate } from 'react-router-dom';
 import { useState, type FormEvent } from 'react';
-// import authService from '../../services/authService';
+import authService from '../../services/authService';
 
 function Login() {
   const [email, setEmail] = useState('');
@@ -19,7 +19,7 @@ function Login() {
     setErro('');
 
     try {
-      // await authService.logar(email, senha);
+      await authService.logar(email, senha);
       navigate('/admProdutos');
     } catch {
       setErro('Não foi possível entrar. Email ou senha incorretos!');

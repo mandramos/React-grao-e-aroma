@@ -7,6 +7,7 @@ import type { Categoria } from '../../types/Categoria';
 import produtoService from '../../services/produtoService';
 import categoriaService from '../../services/categoriaService';
 
+
 const formularioVazio: ProdutoRequest = {
   nome: '',
   descricaoCurta: '',

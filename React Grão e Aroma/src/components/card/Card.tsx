@@ -21,14 +21,16 @@ function Card({
   nota,
 }: CardProps) {
   return (
-    <div className="prod_card">
+    <Link
+      to={`/detalheProduto/${id}`}
+      className="prod_card"
+      style={{ textDecoration: 'none', color: 'inherit' }}
+    >
       <figure>
         <img src={imgProduto} alt={nome} />
       </figure>
 
-      <h2>
-        <Link to={`/detalheProduto/${id}`}>{nome}</Link>
-      </h2>
+      <h2>{nome}</h2>
 
       <p className="card_desc">{descricao}</p>
 
@@ -44,7 +46,7 @@ function Card({
           <span>({quantidadeAvaliacoes})</span>
         </div>
       </div>
-    </div>
+    </Link>
   );
 }
 

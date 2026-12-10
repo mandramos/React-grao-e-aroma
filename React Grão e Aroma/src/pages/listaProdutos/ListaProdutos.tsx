@@ -29,10 +29,9 @@ function ListaProdutos() {
     (produto) =>
       produto.ativo &&
       (!categoria || produto.categoriaIds.includes(categoria)) &&
-      (!busca ||
-        `${produto.nome} ${produto.descricaoCurta}`
-          .toLocaleLowerCase('pt-BR')
-          .includes(busca))
+      (!busca || `${produto.nome} ${produto.descricaoCurta}`
+        .toLocaleLowerCase('pt-BR')
+        .includes(busca))
   );
 
   function handleBusca(valor: string) {

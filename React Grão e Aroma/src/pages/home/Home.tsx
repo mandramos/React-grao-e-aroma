@@ -40,16 +40,17 @@ function Home() {
       <h2>Categorias</h2>
       <hr />
       <div className="cafes">
-        <Link to= "">
+        <Link to= "/produtos?categoria=1">
         <div className="vermelha_e_silvestre">
           <img src={categoria1} alt="" />
-        </div></Link>
-        <Link to="">
+        </div>
+        </Link>
+        <Link to="/produtos?categoria=2">
         <div className="cacau_e_fineza">
           <img src={categoria2}alt="" />
         </div>
         </Link>
-        <Link to="">
+        <Link to="/produtos?categoria=3">
         <div className="sitrico_e_brilho">
           <img src={categoria3} alt="" />
         </div>
